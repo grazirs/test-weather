@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <header>
+    <img src="./src/assets/images/logo.svg" alt="Logo" />
+
+    <div class="title-container">
+      <h1>How's the sky looking today?</h1>
+
+      <div>
+        <input
+          type="search"
+          placeholder="Search for a place..."
+          class="search-input"
+        />
+        <button class="search-button">Search</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="card-container">
+      <div class="card">
+        <div>
+          <h2 class="city"></h2>
+          <p class="current-day"></p>
+        </div>
+
+        <div>
+          <p class="temperature"></p>
+        </div>
+      </div>
+
+      <div class="card-details">
+        <div>
+          <p>Feels like</p>
+          <span></span>
+        </div>
+
+        <div>
+          <p>Humidity</p>
+          <span></span>
+        </div>
+
+        <div>
+          <p>Wind</p>
+          <span></span>
+        </div>
+
+        <div>
+          <p>Precipitation</p>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="./src/script.js"></script>
+</body>
+</html>
